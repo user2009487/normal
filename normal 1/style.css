@@ -1,0 +1,83 @@
+   *{
+        padding: 0;
+    }
+
+    body{
+        background-color: lightskyblue;
+    }
+
+    .qq{
+        text-align: center;
+        background-color: cornflowerblue;
+        padding: 1px;
+        border-radius: 5px;
+        color: darkred;
+        border: 3px solid black;
+        transition: 1s;
+        margin-bottom: 30px;
+        margin-top: 5px;
+    }
+
+    .qq:hover{
+        color:darkblue;
+        background-color: chartreuse;
+        transition: 1s;
+        font-size: 35px;
+        
+    }
+    
+    .tt{
+        padding-top: 0;
+        border: 3px solid black;
+        padding: 3px;
+        background-color: white;
+        border-radius: 2px;
+    }
+
+    button{
+        background-color:crimson;
+        color: white;
+        padding: 3px;
+        padding-left: 10px;
+        padding-right: 10px;
+        border-radius: 5px;
+        border: 2px solid black;
+    }
+
+    .ww{
+        margin-bottom: 7px;
+        margin-top: 0px;
+        background-color: aliceblue;
+        width: min-content;
+        padding: 3px;
+        border: 2px solid black;
+        border-radius: 4px;
+        
+        
+    }
+
+    .qw {
+        margin-top: 5px;
+        width: 260px;
+        border: 3px solid black;
+        padding: 3px;
+        background-color: white;
+        border-radius: 2px;
+
+    }
+
+    .ss {
+        margin-bottom: 0;
+        margin-top: 15px;
+        background-color: aliceblue;
+        width: min-content;
+        padding: 5px;
+        border: 2px solid black;
+        border-radius: 4px;
+
+    }
+
+    .container{
+        display: flex;
+        flex-direction: row;
+    }
